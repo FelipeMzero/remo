@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prefeitura Municipal de Oriximiná - Portal oficial com serviços, notícias, transparência e acesso à informação para os cidadãos oriximinaenses.">
+  <meta name="keywords" content="Oriximiná, Prefeitura, Pará, serviços públicos, transparência">
+  <meta name="author" content="Prefeitura Municipal de Oriximiná">
+  <meta property="og:title" content="Prefeitura Municipal de Oriximiná">
+  <meta property="og:description" content="Portal oficial da Prefeitura Municipal de Oriximiná — serviços, transparência e informações.">
+  <meta property="og:type" content="website">
+  <title>Prefeitura Municipal de Oriximiná</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="https://www.oriximina.pa.gov.br/wp-content/uploads/2023/09/cropped-1.fw_-32x32.png" sizes="32x32" type="image/png">
+</head>
+<body>
+
+  <!-- ============================================
+       HEADER
+       ============================================ -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo">
+        <img src="https://www.oriximina.pa.gov.br/wp-content/themes/acessoinformacao/images/orixii.png" alt="Prefeitura de Oriximiná">
+      </a>
+
+      <nav class="nav" id="main-nav">
+        <a href="index.html" class="nav-link active">Início</a>
+        <div class="nav-item">
+          <a href="#" class="nav-link">Prefeitura ▾</a>
+          <div class="nav-dropdown">
+            <a href="https://www.oriximina.pa.gov.br/estrutura-organizacional">Estrutura Organizacional</a>
+            <a href="https://www.oriximina.pa.gov.br/category/agenda">Agenda do Prefeito</a>
+            <a href="https://www.oriximina.pa.gov.br/category/agenda-vice-prefeito">Agenda do Vice-Prefeito</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="#" class="nav-link">O Município ▾</a>
+          <div class="nav-dropdown">
+            <a href="https://www.oriximina.pa.gov.br/fotos">Galeria de Fotos</a>
+            <a href="https://www.oriximina.pa.gov.br/contato">Contato</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="#" class="nav-link">Secretarias ▾</a>
+          <div class="nav-dropdown">
+            <a href="https://www.oriximina.pa.gov.br/category/secretaria-de-educacao">Secretaria de Educação</a>
+            <a href="https://www.oriximina.pa.gov.br/category/institucional">Institucional</a>
+            <a href="https://www.oriximina.pa.gov.br/category/infraestrutura">Infraestrutura</a>
+          </div>
+        </div>
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#transparencia" class="nav-link">Transparência</a>
+        <a href="https://www.oriximina.pa.gov.br/contato" class="nav-link">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="header-search-btn" aria-label="Pesquisar" id="search-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+        <a href="https://www.oriximina.pa.gov.br/receitas" class="btn-transparency">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+          Transparência
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay -->
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+
+  <!-- Mobile Navigation -->
+  <nav class="mobile-nav" id="mobile-nav">
+    <a href="index.html">Início</a>
+    <a href="https://www.oriximina.pa.gov.br/estrutura-organizacional">Estrutura Organizacional</a>
+    <a href="https://www.oriximina.pa.gov.br/category/agenda">Agenda do Prefeito</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#noticias">Notícias</a>
+    <a href="#acesso-info">Acesso à Informação</a>
+    <a href="#transparencia">Transparência</a>
+    <a href="https://www.oriximina.pa.gov.br/licitacoes">Licitações</a>
+    <a href="https://www.oriximina.pa.gov.br/contratos">Contratos</a>
+    <a href="https://oriximina.1dom.com.br/">Diário Oficial</a>
+    <a href="https://www.oriximina.pa.gov.br/esic">e-SIC</a>
+    <a href="https://www.oriximina.pa.gov.br/ouvidoria">Ouvidoria</a>
+    <a href="https://www.oriximina.pa.gov.br/contato">Contato</a>
+  </nav>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-box">
+      <input type="text" placeholder="O que você está procurando?" aria-label="Pesquisar">
+      <button class="search-close" aria-label="Fechar busca">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ============================================
+       HERO SLIDER
+       ============================================ -->
+  <section class="hero">
+    <div class="hero-slider">
+      <!-- Slide 1 -->
+      <div class="hero-slide active">
+        <img src="https://www.oriximina.pa.gov.br/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-24-at-14.47.56-3-e1774386489396.jpeg" alt="Assistência Social promove cursos">
+        <div class="hero-slide-overlay"></div>
+        <div class="hero-content container">
+          <span class="hero-tag">Notícia</span>
+          <h2 class="hero-title">Assistência Social promove cursos de produção de chocolates e fortalece autonomia de famílias</h2>
+          <span class="hero-date">23 de março de 2026</span>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="hero-slide">
+        <img src="https://www.oriximina.pa.gov.br/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-21-at-14.50.37-e1774144508486.jpeg" alt="Sessão solene reconhece trajetórias">
+        <div class="hero-slide-overlay"></div>
+        <div class="hero-content container">
+          <span class="hero-tag">Institucional</span>
+          <h2 class="hero-title">Sessão solene reconhece trajetórias de serviço público e contribuição social em Oriximiná</h2>
+          <span class="hero-date">22 de março de 2026</span>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="hero-slide">
+        <img src="https://www.oriximina.pa.gov.br/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-22-at-19.18.56.jpeg" alt="Prefeitura entrega quadra coberta">
+        <div class="hero-slide-overlay"></div>
+        <div class="hero-content container">
+          <span class="hero-tag">Educação</span>
+          <h2 class="hero-title">No Bairro Cidade Nova, Prefeitura entrega nova quadra coberta da Escola Nova Esperança</h2>
+          <span class="hero-date">21 de março de 2026</span>
+        </div>
+      </div>
+      <!-- Slide 4 -->
+      <div class="hero-slide">
+        <img src="https://www.oriximina.pa.gov.br/wp-content/uploads/2026/03/Design-sem-nome-6.jpg" alt="REURB-S no bairro São Lázaro">
+        <div class="hero-slide-overlay"></div>
+        <div class="hero-content container">
+          <span class="hero-tag">Prefeitura</span>
+          <h2 class="hero-title">Prefeitura realiza atendimento e atualização cadastral de famílias do REURB-S no bairro São Lázaro</h2>
+          <span class="hero-date">20 de março de 2026</span>
+        </div>
+      </div>
+      <!-- Slide 5 -->
+      <div class="hero-slide">
+        <img src="https://www.oriximina.pa.gov.br/wp-content/uploads/2026/03/dsc5778-UlZWe3.jpg" alt="Selo UNICEF">
+        <div class="hero-slide-overlay"></div>
+        <div class="hero-content container">
+          <span class="hero-tag">Educação</span>
+          <h2 class="hero-title">Município participa de encontro do Selo UNICEF e discute avanços na educação e proteção social</h2>
+          <span class="hero-date">19 de março de 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="hero-controls">
+      <button class="hero-btn hero-btn-prev" aria-label="Anterior">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15,18 9,12 15,6"/>
+        </svg>
+      </button>
+      <button class="hero-btn hero-btn-next" aria-label="Próximo">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9,6 15,12 9,18"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Dots -->
+    <div class="hero-dots">
+      <span class="hero-dot active"></span>
+      <span class="hero-dot"></span>
+      <span class="hero-dot"></span>
+      <span class="hero-dot"></span>
+      <span class="hero-dot"></span>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SERVIÇOS
+       ============================================ -->
+  <section class="section services" id="servicos">
+    <div class="container">
+      <div class="section-divider reveal"></div>
+      <h2 class="section-title reveal">Serviços</h2>
+      <p class="section-subtitle reveal">Acesse os serviços digitais da prefeitura de forma rápida e simplificada.</p>
+
+      <div class="services-grid">
+        <!-- 1 -->
+        <a href="https://www.tributosnet.com.br/oriximina/iptupremiado/webapp/" class="service-card reveal reveal-delay-1" target="_blank">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9,22 9,12 15,12 15,22"/>
+            </svg>
+          </div>
+          <h3>IPTU Premiado 2025</h3>
+        </a>
+        <!-- 2 -->
+        <a href="https://oriximina.1doc.com.br/b.php?pg=o/wp" class="service-card reveal reveal-delay-2" target="_blank">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14,2 14,8 20,8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+            </svg>
+          </div>
+          <h3>Protocolo Digital</h3>
+        </a>
+        <!-- 3 -->
+        <a href="https://portal.preforiximina-pa.agilicloud.com.br/Usuario/Login.aspx" class="service-card reveal reveal-delay-3" target="_blank">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
+              <line x1="1" y1="10" x2="23" y2="10"/>
+            </svg>
+          </div>
+          <h3>Contra-Cheque</h3>
+        </a>
+        <!-- 4 -->
+        <a href="https://meuacesso.agilicloud.com.br/" class="service-card reveal reveal-delay-4" target="_blank">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="8.5" cy="7" r="4"/>
+              <line x1="20" y1="8" x2="20" y2="14"/>
+              <line x1="23" y1="11" x2="17" y2="11"/>
+            </svg>
+          </div>
+          <h3>Holerite</h3>
+        </a>
+        <!-- 5 -->
+        <a href="https://oriximina.notacontrol.com.br/portal/areas/certidao-alvara/emissao-certidao" class="service-card reveal reveal-delay-1" target="_blank">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22,4 12,14.01 9,11.01"/>
+            </svg>
+          </div>
+          <h3>Certidões</h3>
+        </a>
+        <!-- 6 -->
+        <a href="https://www.issnetonline.com.br/oriximina/online/login/login.aspx" class="service-card reveal reveal-delay-2" target="_blank">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="1" x2="12" y2="23"/>
+              <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+            </svg>
+          </div>
+          <h3>Nota Fiscal Eletrônica</h3>
+        </a>
+        <!-- 7 -->
+        <a href="https://oriximina.lab.sistemasnemesis.com.br/login" class="service-card reveal reveal-delay-3" target="_blank">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+            </svg>
+          </div>
+          <h3>Sistema de Saúde</h3>
+        </a>
+        <!-- 8 -->
+        <a href="https://oriximina.notacontrol.com.br/portal/areas/home" class="service-card reveal reveal-delay-4" target="_blank">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+          </div>
+          <h3>Portal do Contribuinte</h3>
+        </a>
+        <!-- 9 -->
+        <a href="https://oriximina.notacontrol.com.br/portal/areas/emissao-guia" class="service-card reveal reveal-delay-1" target="_blank">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13"/>
+              <polygon points="16,8 20,8 23,11 23,16 16,16 16,8"/>
+              <circle cx="5.5" cy="18.5" r="2.5"/>
+              <circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+          </div>
+          <h3>IPTU</h3>
+        </a>
+        <!-- 10 -->
+        <a href="https://oriximina.notacontrol.com.br/portal/areas/certidao-alvara/emissao-alvara" class="service-card reveal reveal-delay-2" target="_blank">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15 7h3a5 5 0 0 1 5 5 5 5 0 0 1-5 5h-3m-6 0H6a5 5 0 0 1-5-5 5 5 0 0 1 5-5h3"/>
+              <line x1="8" y1="12" x2="16" y2="12"/>
+            </svg>
+          </div>
+          <h3>Alvará</h3>
+        </a>
+        <!-- 11 -->
+        <a href="https://oriximina.yantec.com.br/login" class="service-card reveal reveal-delay-3" target="_blank">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+            </svg>
+          </div>
+          <h3>Sistema i-Educar</h3>
+        </a>
+        <!-- 12 -->
+        <a href="https://www.oriximina.pa.gov.br/fornecedor" class="service-card reveal reveal-delay-4" target="_blank">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+            </svg>
+          </div>
+          <h3>Cadastro de Fornecedores</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       NOTÍCIAS
+       ============================================ -->
+  <section class="section" id="noticias">
+    <div class="container">
+      <div class="section-divider reveal"></div>
+      <h2 class="section-title reveal">Últimas Notícias</h2>
+      <p class="section-subtitle reveal">Acompanhe as novidades da gestão municipal de Oriximiná.</p>
+
+      <div class="news-grid">
+        <!-- Notícia 1 -->
+        <a href="https://www.oriximina.pa.gov.br/assistencia-social-promove-cursos-de-producao-de-chocolates-e-fortalece-autonomia-de-familias-em-oriximina" class="news-card reveal reveal-delay-1">
+          <div class="news-card-img-wrapper">
+            <img src="https://www.oriximina.pa.gov.br/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-24-at-14.47.56-3-e1774386489396-1024x525.jpeg" alt="Cursos de produção de chocolates" class="news-card-img">
+          </div>
+          <div class="news-card-body">
+            <span class="news-card-tag">Assistência Social</span>
+            <h3 class="news-card-title">Assistência Social promove cursos de produção de chocolates e fortalece autonomia de famílias em Oriximiná</h3>
+            <span class="news-card-date">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              23 de março de 2026
+            </span>
+          </div>
+        </a>
+        <!-- Notícia 2 -->
+        <a href="https://www.oriximina.pa.gov.br/sessao-solene-reconhece-trajetorias-de-servico-publico-e-contribuicao-social-em-oriximina" class="news-card reveal reveal-delay-2">
+          <div class="news-card-img-wrapper">
+            <img src="https://www.oriximina.pa.gov.br/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-21-at-14.50.37-e1774144508486-1024x554.jpeg" alt="Sessão solene" class="news-card-img">
+          </div>
+          <div class="news-card-body">
+            <span class="news-card-tag">Institucional</span>
+            <h3 class="news-card-title">Sessão solene reconhece trajetórias de serviço público e contribuição social em Oriximiná</h3>
+            <span class="news-card-date">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              22 de março de 2026
+            </span>
+          </div>
+        </a>
+        <!-- Notícia 3 -->
+        <a href="https://www.oriximina.pa.gov.br/no-bairro-cidade-nova-prefeitura-entrega-nova-quadra-coberta-da-escola-nova-esperanca" class="news-card reveal reveal-delay-3">
+          <div class="news-card-img-wrapper">
+            <img src="https://www.oriximina.pa.gov.br/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-22-at-19.18.56-1024x682.jpeg" alt="Quadra coberta da Escola Nova Esperança" class="news-card-img">
+          </div>
+          <div class="news-card-body">
+            <span class="news-card-tag">Educação</span>
+            <h3 class="news-card-title">No Bairro Cidade Nova, Prefeitura entrega nova quadra coberta da Escola Nova Esperança</h3>
+            <span class="news-card-date">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              21 de março de 2026
+            </span>
+          </div>
+        </a>
+      </div>
+
+      <div class="news-more reveal">
+        <a href="https://www.oriximina.pa.gov.br/category/noticia" class="btn-outline">
+          Ver todas as notícias
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ACESSO À INFORMAÇÃO
+       ============================================ -->
+  <section class="section access-info" id="acesso-info">
+    <div class="container">
+      <div class="section-divider reveal"></div>
+      <h2 class="section-title reveal">Acesso à Informação</h2>
+      <p class="section-subtitle reveal">A Lei nº 12.527/2011 regulamenta o direito constitucional de acesso às informações públicas.</p>
+
+      <div class="access-grid">
+        <!-- 1 -->
+        <a href="https://www.oriximina.pa.gov.br/estrutura-organizacional" class="access-card reveal reveal-delay-1">
+          <div class="access-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Estrutura Organizacional</h3>
+            <p>Endereços, telefones e emails dos órgãos.</p>
+          </div>
+        </a>
+        <!-- 2 -->
+        <a href="https://www.oriximina.pa.gov.br/category/agenda" class="access-card reveal reveal-delay-2">
+          <div class="access-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Agenda do Prefeito</h3>
+            <p>Agenda oficial do prefeito.</p>
+          </div>
+        </a>
+        <!-- 3 -->
+        <a href="https://www.oriximina.pa.gov.br/documentos?tipo=patrimonio" class="access-card reveal reveal-delay-3">
+          <div class="access-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Patrimônio Público</h3>
+            <p>Listagem do patrimônio público do município.</p>
+          </div>
+        </a>
+        <!-- 4 -->
+        <a href="https://www.oriximina.pa.gov.br/perguntas-frequentes" class="access-card reveal reveal-delay-4">
+          <div class="access-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Perguntas Frequentes</h3>
+            <p>Dúvidas sobre a Lei do Acesso à Informação.</p>
+          </div>
+        </a>
+        <!-- 5 -->
+        <a href="https://www.oriximina.pa.gov.br/documentos?tipo=edital" class="access-card reveal reveal-delay-1">
+          <div class="access-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Editais</h3>
+            <p>Veja os editais publicados.</p>
+          </div>
+        </a>
+        <!-- 6 -->
+        <a href="https://www.oriximina.pa.gov.br/documentos" class="access-card reveal reveal-delay-2">
+          <div class="access-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Documentos</h3>
+            <p>Veja todos os documentos.</p>
+          </div>
+        </a>
+        <!-- 7 -->
+        <a href="https://www.oriximina.pa.gov.br/sic" class="access-card reveal reveal-delay-3">
+          <div class="access-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <div>
+            <h3>e-SIC</h3>
+            <p>Faça seu pedido de informação.</p>
+          </div>
+        </a>
+        <!-- 8 -->
+        <a href="https://www.oriximina.pa.gov.br/licitacoes" class="access-card reveal reveal-delay-4">
+          <div class="access-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9,11 12,14 22,4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Licitações</h3>
+            <p>Consulte as licitações do município.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TRANSPARÊNCIA
+       ============================================ -->
+  <section class="section transparency" id="transparencia">
+    <div class="container">
+      <div class="section-divider reveal" style="background: linear-gradient(90deg, rgba(255,255,255,0.5), var(--accent-light));"></div>
+      <h2 class="section-title reveal">Portal da Transparência</h2>
+      <p class="transparency-description reveal">
+        Este portal segue as diretrizes do Programa Nacional de Transparência Pública a fim de garantir o acesso à informação de forma clara e acessível para todo cidadão.
+      </p>
+
+      <div class="transparency-btns reveal">
+        <a href="https://www.oriximina.pa.gov.br/receitas" class="btn-glass">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+          </svg>
+          Receitas
+        </a>
+        <a href="https://www.oriximina.pa.gov.br/despesas" class="btn-glass">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/>
+          </svg>
+          Despesas
+        </a>
+        <a href="https://www.oriximina.pa.gov.br/licitacoes" class="btn-glass">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/>
+          </svg>
+          Licitações
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <img src="https://www.oriximina.pa.gov.br/wp-content/themes/acessoinformacao/images/orixii.png" alt="Brasão de Oriximiná">
+          <p>Prefeitura Municipal de Oriximiná. Trabalhando pelo desenvolvimento e bem-estar de todos os cidadãos oriximinaenses.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/prefeituradeoriximina_pa/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.facebook.com/ORIXIMINAPREFEITURA" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/channel/UCfO-FHqcHPg3y_dMivWwm-w" target="_blank" rel="noopener" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75,15.02 15.5,11.75 9.75,8.48"/></svg>
+            </a>
+            <a href="https://api.whatsapp.com/send/?phone=559335443837&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            </a>
+            <a href="https://webmail.oriximina.pa.gov.br" target="_blank" rel="noopener" aria-label="Webmail">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+        <!-- Acesso à Informação -->
+        <div class="footer-column">
+          <h4>Acesso à Informação</h4>
+          <a href="http://portal.preforiximina-pa.agilicloud.com.br/Cidadao/ConsultaServidores.aspx">Folha de Pessoal</a>
+          <a href="https://www.oriximina.pa.gov.br/documentos?tipo=convenio">Convênios</a>
+          <a href="https://www.oriximina.pa.gov.br/estrutura-organizacional">Estrutura Organizacional</a>
+          <a href="https://www.oriximina.pa.gov.br/regulamentacao-da-lai">Regulamentação da LAI</a>
+          <a href="https://www.oriximina.pa.gov.br/licitacoes">Licitações</a>
+          <a href="https://www.oriximina.pa.gov.br/contratos">Contratos</a>
+          <a href="https://www.oriximina.pa.gov.br/documentos?tipo=lei">Leis</a>
+          <a href="https://www.oriximina.pa.gov.br/documentos?tipo=decreto">Decretos</a>
+          <a href="https://www.oriximina.pa.gov.br/esic">e-SIC</a>
+        </div>
+        <!-- Serviços -->
+        <div class="footer-column">
+          <h4>Serviços</h4>
+          <a href="http://portal.preforiximina-pa.agilicloud.com.br/">Contra-Cheque</a>
+          <a href="https://oriximina.1dom.com.br/">Diário Oficial</a>
+          <a href="https://oriximina.yantec.com.br/login">Sistema i-Educar</a>
+          <a href="https://www.issnetonline.com.br/oriximina/online/login/login.aspx">Nota Fiscal Eletrônica</a>
+          <a href="https://oriximina.lab.sistemasnemesis.com.br/login">Sistema de Saúde</a>
+          <a href="https://oriximina.notacontrol.com.br/portal/areas/home">Portal do Contribuinte</a>
+          <a href="https://www.oriximina.pa.gov.br/ouvidoria">Ouvidoria</a>
+        </div>
+        <!-- Atendimento -->
+        <div class="footer-column">
+          <h4>Atendimento</h4>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Rua Barão do Rio Branco, Nº 2336<br>Centro, CEP: 68270-000<br>Oriximiná - PA</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+            <span>Seg a Sex: 08h às 14h</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>(93) 3544-3837</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Prefeitura Municipal de Oriximiná. Todos os direitos reservados.</span>
+        <span><a href="https://www.oriximina.pa.gov.br/mapa-do-site" style="color: var(--gray-400);">Mapa do Site</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scroll-top" aria-label="Voltar ao topo">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18,15 12,9 6,15"/>
+    </svg>
+  </button>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
